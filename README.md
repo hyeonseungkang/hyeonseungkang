@@ -36,4 +36,4 @@ https://hyeonseungkang.github.io
 
 ## Github Statistics
 
-[![HyeonseungKang's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=hyeonseungkang&show_icons=true&hide_title=true)](https://github.com/hyeonseungkang)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=hyeonseungkang&rank_icon=github&include_all_commits=true&disable_animations=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=hyeonseungkang&rank_icon=github&include_all_commits=true&disable_animations=true&theme=light_github)
